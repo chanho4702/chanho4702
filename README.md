@@ -213,11 +213,5 @@ flowchart LR
 <!-- ║  GITHUB STATS  ─  아래 YOUR_GITHUB_ID 를 본인 깃허브 아이디로 ║ -->
 <!-- ╚══════════════════════════════════════════════════════════╝ -->
 
-<div align="center">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=chanho4702&show_icons=true&hide_border=true&title_color=F2A24C&icon_color=F2A24C&text_color=8B98A7&bg_color=0A0E13)
-![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=chanho4702&layout=compact&hide_border=true&title_color=F2A24C&text_color=8B98A7&bg_color=0A0E13)
-
-</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F2A24C,100:0A0E13&height=120&section=footer" width="100%" />
