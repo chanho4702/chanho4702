@@ -100,28 +100,26 @@
 
 ```mermaid
 flowchart LR
-    U["팀원<br/>브라우저"] --> GW
+    U["팀원 · 브라우저"] --> GW
     AI["Claude Code · Codex"] -- "MCP · agp_ 토큰" --> GW
-    KC["Keycloak SSO"] -. OIDC .-> AUTH["auth-server<br/>RS256 JWT"]
-    AUTH -.-> GW
-    subgraph BASE["WorkBase"]
-        GW["게이트웨이<br/>Spring Cloud Gateway"]
-        ORG["조직·권한 · 검색"]
+    subgraph BASE["WorkBase — SSO · 게이트웨이 · 조직·권한 · 검색"]
+        direction TB
+        KC["Keycloak SSO<br/>auth-server JWT"] -.-> GW["게이트웨이"]
     end
-    GW --> WP["WorkPage<br/>위키·문서"]
+    GW --> WM["WorkMate<br/>AI 팀원 · MCP"]
     GW --> WT["WorkTrack<br/>이슈·스프린트"]
+    GW --> WP["WorkPage<br/>위키·문서"]
     GW --> WK["WorkTalk<br/>게시판"]
-    GW --> WM["WorkMate<br/>MCP 서버"]
-    WM -- "claim_issue · 상태 전이" --> WT
-    WM -- "create_page · 작업 보고서" --> WP
-    WP & WT & WK -. 권한 확인 .-> ORG
+    WM -- "이슈 집기 · 상태 전이" --> WT
+    WM -- "작업 보고서" --> WP
 
     classDef product fill:#121826,stroke:#8FAEFF,color:#F6F5F1
-    classDef core fill:#F6F5F1,stroke:#4F63D8,color:#121826
+    classDef core fill:#FFFFFF,stroke:#4F63D8,color:#121826
     classDef ext fill:#F2A24C,stroke:#F2A24C,color:#121826
     class WP,WT,WK,WM product
-    class GW,ORG,AUTH,KC core
+    class GW,KC core
     class U,AI ext
+    style BASE fill:#F6F5F1,stroke:#4F63D8,color:#121826
 ```
 
 <br/>
