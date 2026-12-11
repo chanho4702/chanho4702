@@ -1,11 +1,192 @@
-<!-- ╔══════════════════════════════════════════════════════════╗ -->
-<!-- ║  HEADER                                                    ║ -->
-<!-- ╚══════════════════════════════════════════════════════════╝ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E13,100:F2A24C&height=200&section=header&text=Chanho%20Kim&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20|%20Platform%20Builder%20|%20AI-Driven%20Engineering&descSize=16&descAlignY=60" width="100%" />
+<img src="https://raw.githubusercontent.com/chanho4702/chanho4702/main/assets/brand/work-banner.svg" alt="Work — 셀프호스팅 협업 제품군: 문서·이슈·AI 팀원을 우리 서버에서" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=900&color=F2A24C&center=true&vCenter=true&width=720&lines=Don%27t+build+services+repeatedly.;Build+a+platform+that+builds+services.)](https://github.com/Chanho-Kim)
+<br/>
+
+**셀프호스팅 협업 제품군 — 문서·이슈·AI 팀원을 우리 서버에서.**<br/>
+하나의 로그인·게이트웨이(**WorkBase**) 위에 올라가며, 제품마다 따로 도입할 수도 있습니다.
+
+<br/>
+
+<a href="#제품"><img src="https://img.shields.io/badge/제품-5-8FAEFF?style=flat-square&labelColor=121826" alt="제품 5"></a>
+<a href="#직접-설치해-보기"><img src="https://img.shields.io/badge/배포-self--hosted-F2A24C?style=flat-square&labelColor=121826" alt="self-hosted"></a>
+
+</div>
+
+<br/>
+
+## 제품
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chanho4702/chanho4702/main/assets/brand/workpage-wordmark-dark.svg"><img src="https://raw.githubusercontent.com/chanho4702/chanho4702/main/assets/brand/workpage-wordmark-light.svg" alt="WorkPage" height="40"></picture>
+
+**팀 문서·위키 — Confluence 대안**
+
+- 스페이스·계층형 페이지, 저장 포맷은 마크다운 — 문서가 에디터에 갇히지 않음
+- 실시간 공동 편집 · 인라인 댓글 · 구독 · 리비전 · 라벨 · 백링크
+- 템플릿·매크로, 컨플루언스·노션 이관
+
+<a href="https://github.com/chanho4702/WIKI"><code>WIKI</code></a> · <a href="https://github.com/chanho4702/wiki-backend"><code>wiki-backend</code></a> · <a href="https://github.com/chanho4702/collaboration-service"><code>collaboration-service</code></a> · <a href="https://github.com/chanho4702/migration-service"><code>migration-service</code></a>
+
+</td>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chanho4702/chanho4702/main/assets/brand/worktrack-wordmark-dark.svg"><img src="https://raw.githubusercontent.com/chanho4702/chanho4702/main/assets/brand/worktrack-wordmark-light.svg" alt="WorkTrack" height="40"></picture>
+
+**이슈·스프린트 관리(ALM) — Jira 대안**
+
+- 백로그 · 스프린트 · 칸반 · 간트 · 대시보드 · 워크로그
+- 워크플로 캔버스·상태/타입 레지스트리, AQL 질의, 자동화
+- 한국어 스마트 검색 · 필터 URL 공유
+
+<a href="https://github.com/chanho4702/ALM"><code>ALM</code></a> · <a href="https://github.com/chanho4702/alm-backend"><code>alm-backend</code></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chanho4702/chanho4702/main/assets/brand/workmate-wordmark-dark.svg"><img src="https://raw.githubusercontent.com/chanho4702/chanho4702/main/assets/brand/workmate-wordmark-light.svg" alt="WorkMate" height="40"></picture>
+
+**MCP로 WorkPage·WorkTrack을 직접 다루는 AI 팀원**
+
+- Claude Code·Codex 같은 코딩 에이전트가 MCP 도구 27종으로 이슈를 만들고 옮기고 위키에 보고서를 씀
+- 에이전트는 조직 멤버(페르소나) — 모든 기록이 사람이 아닌 페르소나 명의로 남음
+- 승인 게이트·예산 상한·킬 스위치, 보고서 없는 완료 금지
+
+<sub>비공개 저장소</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chanho4702/chanho4702/main/assets/brand/worktalk-wordmark-dark.svg"><img src="https://raw.githubusercontent.com/chanho4702/chanho4702/main/assets/brand/worktalk-wordmark-light.svg" alt="WorkTalk" height="40"></picture>
+
+**사내 게시판**
+
+- 게시글·댓글을 관리하는 게시판 서비스
+- WorkBase SSO 한 계정으로 다른 제품과 같이 로그인
+- 개인 API 토큰의 게시판 읽기·쓰기 스코프로 자동화
+
+<a href="https://github.com/chanho4702/backend-server"><code>backend-server</code></a>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chanho4702/chanho4702/main/assets/brand/workbase-wordmark-dark.svg"><img src="https://raw.githubusercontent.com/chanho4702/chanho4702/main/assets/brand/workbase-wordmark-light.svg" alt="WorkBase" height="40"></picture>
+
+**플랫폼 코어 — Keycloak SSO · 게이트웨이 · 이벤트 기반 MSA 골격**
+
+- Keycloak OIDC 리다이렉트(구글 포함) + 자체 RS256 JWT, 백채널 로그아웃
+- Spring Cloud Gateway 단일 진입점 — JWT 조기 차단 · rate-limit, Eureka 디스커버리
+- 조직·권한(org-service) · 통합 검색 · Redis Streams 이벤트 · stdout JSON → Alloy → Loki → Grafana 관측
+
+<a href="https://github.com/chanho4702/platform-backend"><code>platform-backend</code></a> · <a href="https://github.com/chanho4702/auth-server"><code>auth-server</code></a> · <a href="https://github.com/chanho4702/gateway-server"><code>gateway-server</code></a> · <a href="https://github.com/chanho4702/eureka-server"><code>eureka-server</code></a> · <sub>infra-settings(비공개)</sub>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## 어떻게 맞물리나
+
+모든 제품은 같은 SSO와 게이트웨이 위에서 돕니다. 사람은 브라우저로, AI 팀원은 MCP로 같은 문을 지나고, WorkMate는 WorkTrack에서 이슈를 집어 일한 뒤 WorkPage에 작업 보고서를 남깁니다.
+
+```mermaid
+flowchart LR
+    U["팀원<br/>브라우저"] --> GW
+    AI["Claude Code · Codex"] -- "MCP · agp_ 토큰" --> GW
+    KC["Keycloak SSO"] -. OIDC .-> AUTH["auth-server<br/>RS256 JWT"]
+    AUTH -.-> GW
+    subgraph BASE["WorkBase"]
+        GW["게이트웨이<br/>Spring Cloud Gateway"]
+        ORG["조직·권한 · 검색"]
+    end
+    GW --> WP["WorkPage<br/>위키·문서"]
+    GW --> WT["WorkTrack<br/>이슈·스프린트"]
+    GW --> WK["WorkTalk<br/>게시판"]
+    GW --> WM["WorkMate<br/>MCP 서버"]
+    WM -- "claim_issue · 상태 전이" --> WT
+    WM -- "create_page · 작업 보고서" --> WP
+    WP & WT & WK -. 권한 확인 .-> ORG
+
+    classDef product fill:#121826,stroke:#8FAEFF,color:#F6F5F1
+    classDef core fill:#F6F5F1,stroke:#4F63D8,color:#121826
+    classDef ext fill:#F2A24C,stroke:#F2A24C,color:#121826
+    class WP,WT,WK,WM product
+    class GW,ORG,AUTH,KC core
+    class U,AI ext
+```
+
+<br/>
+
+## 직접 설치해 보기
+
+- **셀프호스팅(온프렘)** — 서버 한 대에 Docker Compose 한 벌로 올립니다. 서비스 이미지는 GitHub Actions가 빌드해 GHCR에 올립니다.
+- **오리진 하나** — nginx 아래 `/wiki/`, `/alm/` 처럼 한 주소에서 모든 제품을 씁니다. 로그인은 한 번(Keycloak SSO).
+- **설치 옵션은 스위치 하나** — 메일은 `MAIL_MODE`(none / external / relay / full), 통합 검색은 `SEARCH_MODE`(lite 기본 / opensearch / external).
+- **필요한 제품만** — WorkBase 위에 WorkPage·WorkTrack·WorkMate·WorkTalk을 골라 올릴 수 있습니다.
+
+<sub>상세 설치 문서는 비공개 인프라 저장소에서 관리합니다.</sub>
+
+<br/>
+
+## 기술 스택
+
+<div align="center">
+
+![Java 24](https://img.shields.io/badge/Java_24-121826?style=for-the-badge&logo=openjdk&logoColor=8FAEFF) ![Spring Boot 4](https://img.shields.io/badge/Spring_Boot_4-121826?style=for-the-badge&logo=springboot&logoColor=8FAEFF) ![Spring Cloud Gateway](https://img.shields.io/badge/Spring_Cloud_Gateway-121826?style=for-the-badge&logo=spring&logoColor=8FAEFF) ![Keycloak](https://img.shields.io/badge/Keycloak-121826?style=for-the-badge&logo=keycloak&logoColor=8FAEFF) ![gRPC](https://img.shields.io/badge/gRPC-121826?style=for-the-badge&logo=google&logoColor=8FAEFF)
+<br/>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-121826?style=for-the-badge&logo=postgresql&logoColor=8FAEFF) ![Redis Streams](https://img.shields.io/badge/Redis_Streams-121826?style=for-the-badge&logo=redis&logoColor=8FAEFF) ![OpenSearch](https://img.shields.io/badge/OpenSearch-121826?style=for-the-badge&logo=opensearch&logoColor=8FAEFF) ![MinIO](https://img.shields.io/badge/MinIO-121826?style=for-the-badge&logo=minio&logoColor=8FAEFF)
+<br/>
+![React 19](https://img.shields.io/badge/React_19-121826?style=for-the-badge&logo=react&logoColor=8FAEFF) ![TypeScript](https://img.shields.io/badge/TypeScript-121826?style=for-the-badge&logo=typescript&logoColor=8FAEFF) ![Vite](https://img.shields.io/badge/Vite-121826?style=for-the-badge&logo=vite&logoColor=8FAEFF) ![TipTap](https://img.shields.io/badge/TipTap-121826?style=for-the-badge&logo=tiptap&logoColor=8FAEFF)
+<br/>
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-121826?style=for-the-badge&logo=docker&logoColor=8FAEFF) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-121826?style=for-the-badge&logo=githubactions&logoColor=8FAEFF) ![Nginx](https://img.shields.io/badge/Nginx-121826?style=for-the-badge&logo=nginx&logoColor=8FAEFF) ![Grafana Loki](https://img.shields.io/badge/Grafana_Loki-121826?style=for-the-badge&logo=grafana&logoColor=8FAEFF) ![MCP](https://img.shields.io/badge/MCP-121826?style=for-the-badge&logo=modelcontextprotocol&logoColor=8FAEFF)
+
+</div>
+
+<br/>
+
+## 저장소 맵
+
+| 제품 | 저장소 | 역할 |
+|---|---|---|
+| **WorkPage** | [WIKI](https://github.com/chanho4702/WIKI) | 위키 프론트엔드 (React 19 · TipTap) |
+| | [wiki-backend](https://github.com/chanho4702/wiki-backend) | 스페이스·페이지·버전 이력·첨부 정본 |
+| | [collaboration-service](https://github.com/chanho4702/collaboration-service) | 실시간 공동 편집 (Hocuspocus / Yjs) |
+| | [migration-service](https://github.com/chanho4702/migration-service) | 컨플루언스·노션 이관 엔진 |
+| **WorkTrack** | [ALM](https://github.com/chanho4702/ALM) | 이슈 트래커 프론트엔드 |
+| | [alm-backend](https://github.com/chanho4702/alm-backend) | 프로젝트·이슈 정본 |
+| **WorkMate** | agent-service <sub>(비공개)</sub> | MCP 서버 · 페르소나 · 에이전트 토큰 |
+| **WorkTalk** | [backend-server](https://github.com/chanho4702/backend-server) | 게시판 서비스 (board-service) |
+| **WorkBase** | [platform-backend](https://github.com/chanho4702/platform-backend) | 조직·권한(org-service) · 통합 검색 · 공유 proto/starter |
+| | [auth-server](https://github.com/chanho4702/auth-server) | Keycloak 위임 로그인 · 자체 JWT 발급 |
+| | [gateway-server](https://github.com/chanho4702/gateway-server) | 단일 진입점 · 라우팅 · rate-limit |
+| | [eureka-server](https://github.com/chanho4702/eureka-server) | 서비스 레지스트리 |
+| | infra-settings <sub>(비공개)</sub> | Compose · nginx · 배포 |
+| 공용 | [design-system](https://github.com/chanho4702/design-system) | Chanho Design System — Work 제품군 공용 UI |
+| | [myFront](https://github.com/chanho4702/myFront) | 제품 사이트 |
+
+<br/>
+
+---
+
+<details>
+<summary><b>만든 사람 · 이 플랫폼의 출발점</b> — Chanho Kim, MSA Starter Template과 로드맵</summary>
+
+<br/>
+
+<div align="center">
+
+**Chanho Kim** — Backend Developer · Platform Builder · AI-Driven Engineering
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=900&color=8FAEFF&center=true&vCenter=true&width=720&lines=Don%27t+build+services+repeatedly.;Build+a+platform+that+builds+services.)](https://github.com/Chanho-Kim)
 
 </div>
 
@@ -15,9 +196,7 @@
 코드 작성은 더 이상 병목이 아닙니다 — 진짜 병목은 **인프라 · 아키텍처 설계 · 서비스 간 연동**입니다.
 그래서 새 프로젝트마다 반복되는 작업을 제거하기 위해 재사용 가능한 **MSA Starter Platform** 을 구축하고 있습니다.
 
-<br/>
-
-### 🛠️ Tech Stack
+#### 처음 구상한 스택
 
 <div align="center">
 
@@ -44,22 +223,6 @@
 
 ---
 
-## 🧰 chanho Work — 이 플랫폼 위에서 만든 제품들
-
-셀프호스팅 협업 제품군입니다. 하나의 로그인·게이트웨이(**WorkBase**) 위에 올라가며, 제품마다 따로 도입할 수도 있습니다.
-
-| 제품 | 무엇인가 | 저장소 |
-|---|---|---|
-| **WorkPage** | 팀 위키·문서 — 계층형 페이지, 실시간 공동 편집, 템플릿·매크로, 컨플루언스·노션 이관 | [WIKI](https://github.com/chanho4702/WIKI) · [wiki-backend](https://github.com/chanho4702/wiki-backend) · [collaboration-service](https://github.com/chanho4702/collaboration-service) · [migration-service](https://github.com/chanho4702/migration-service) |
-| **WorkTrack** | 이슈·프로젝트 관리(ALM) — 워크플로 엔진, 보드·백로그·타임라인, AQL 질의, 자동화 | [ALM](https://github.com/chanho4702/ALM) · [alm-backend](https://github.com/chanho4702/alm-backend) |
-| **WorkMate** | AI 팀원 — MCP로 WorkTrack·WorkPage를 직접 다루고, 모든 기록을 에이전트 페르소나 명의로 남김 | 비공개 |
-| **WorkTalk** | 사내 게시판 | [backend-server](https://github.com/chanho4702/backend-server) |
-| **WorkBase** | 플랫폼 코어 — Keycloak SSO, 인증 서버, API 게이트웨이, 조직·권한, 통합 검색 | [platform-backend](https://github.com/chanho4702/platform-backend) · [auth-server](https://github.com/chanho4702/auth-server) · [gateway-server](https://github.com/chanho4702/gateway-server) |
-
-공통 UI는 [Chanho Design System](https://github.com/chanho4702/design-system), 제품 사이트는 [myFront](https://github.com/chanho4702/myFront)에 있습니다.
-
----
-
 ## 🎯 목표
 
 - **빠른 프로젝트 시작** — 표준화된 환경으로 보일러플레이트 최소화
@@ -70,9 +233,6 @@
 
 ---
 
-<!-- ╔══════════════════════════════════════════════════════════╗ -->
-<!-- ║  MSA STARTER TEMPLATE                                       ║ -->
-<!-- ╚══════════════════════════════════════════════════════════╝ -->
 
 ## 🏗️ MSA Starter Template
 
@@ -221,16 +381,11 @@ flowchart LR
 - 컨테이너 오케스트레이션과 GitOps (K8s · ArgoCD)
 - AI 기능 통합 (Spring AI)
 
-> 🗂️ **로드맵 & 공부 정리** — [학습 공간](https://app.notion.com/p/9feba17c225e4cfc9ca149c15c9a3443) · [공부 로드맵](https://app.notion.com/p/380a0d2516be80d49931e9aa35de19ac)
+> **로드맵 & 공부 정리** — [학습 공간](https://app.notion.com/p/9feba17c225e4cfc9ca149c15c9a3443) · [공부 로드맵](https://app.notion.com/p/380a0d2516be80d49931e9aa35de19ac)
 
 https://chanho4702.github.io/service-architecture/
 https://chanho4702.github.io/MyProjectTemplate-architecture/system-architecture.html
 
----
+</details>
 
-<!-- ╔══════════════════════════════════════════════════════════╗ -->
-<!-- ║  GITHUB STATS  ─  아래 YOUR_GITHUB_ID 를 본인 깃허브 아이디로 ║ -->
-<!-- ╚══════════════════════════════════════════════════════════╝ -->
-
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F2A24C,100:0A0E13&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8FAEFF,100:121826&height=110&section=footer" width="100%" />
