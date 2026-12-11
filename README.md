@@ -44,6 +44,22 @@
 
 ---
 
+## 🧰 chanho Work — 이 플랫폼 위에서 만든 제품들
+
+셀프호스팅 협업 제품군입니다. 하나의 로그인·게이트웨이(**WorkBase**) 위에 올라가며, 제품마다 따로 도입할 수도 있습니다.
+
+| 제품 | 무엇인가 | 저장소 |
+|---|---|---|
+| **WorkPage** | 팀 위키·문서 — 계층형 페이지, 실시간 공동 편집, 템플릿·매크로, 컨플루언스·노션 이관 | [WIKI](https://github.com/chanho4702/WIKI) · [wiki-backend](https://github.com/chanho4702/wiki-backend) · [collaboration-service](https://github.com/chanho4702/collaboration-service) · [migration-service](https://github.com/chanho4702/migration-service) |
+| **WorkTrack** | 이슈·프로젝트 관리(ALM) — 워크플로 엔진, 보드·백로그·타임라인, AQL 질의, 자동화 | [ALM](https://github.com/chanho4702/ALM) · [alm-backend](https://github.com/chanho4702/alm-backend) |
+| **WorkMate** | AI 팀원 — MCP로 WorkTrack·WorkPage를 직접 다루고, 모든 기록을 에이전트 페르소나 명의로 남김 | 비공개 |
+| **WorkTalk** | 사내 게시판 | [backend-server](https://github.com/chanho4702/backend-server) |
+| **WorkBase** | 플랫폼 코어 — Keycloak SSO, 인증 서버, API 게이트웨이, 조직·권한, 통합 검색 | [platform-backend](https://github.com/chanho4702/platform-backend) · [auth-server](https://github.com/chanho4702/auth-server) · [gateway-server](https://github.com/chanho4702/gateway-server) |
+
+공통 UI는 [Chanho Design System](https://github.com/chanho4702/design-system), 제품 사이트는 [myFront](https://github.com/chanho4702/myFront)에 있습니다.
+
+---
+
 ## 🎯 목표
 
 - **빠른 프로젝트 시작** — 표준화된 환경으로 보일러플레이트 최소화
